@@ -1,0 +1,22 @@
+<p>Directives Works!</p>
+
+ <p>Using *ngIf </p>
+<button (click)= "isLoggedIn = !isLoggedIn" style = "color:red"> Log </button>
+    <p *ngIf="!isLoggedIn">you are in Login </p>
+    <p *ngIf="!isLoggedIn">you are in LogOut </p>
+
+    <p>Using *ngFor </p>
+    <p *ngFor="let fruit of fruits">{{fruits}}</p>
+
+<p>Using *ngSwitch </p>
+    <select [(ngModel)]="color">
+  <option value="red">Red</option>
+  <option value="blue">Blue</option>
+  <option value="green">Green</option>
+</select>
+
+<div [ngSwitch]="color">
+  <p *ngSwitchCase="'red'">You picked Red!</p>
+  <p *ngSwitchCase="'blue'">You picked Blue!</p>
+  <p *ngSwitchDefault>Unknown color</p>
+</div>
