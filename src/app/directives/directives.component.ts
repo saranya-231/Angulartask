@@ -17,6 +17,6 @@ export class DirectivesComponent {
   fruits =["Apple","Banana","Grapes"];
 
 //*ngSwitch
-  color = 'red';
+  color : String = 'red';
 
 }

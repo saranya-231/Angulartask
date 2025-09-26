@@ -1,0 +1,13 @@
+<h1>{{ title }}</h1>
+<!-- Interpolation: display a value -->
+<p>Welcome, {{ name }}!</p>
+
+<!-- Property binding: set element property from component -->
+
+
+<!-- Event binding: respond to user action -->
+<button (click)="onButtonClick()">Click me</button>
+
+<!-- Two-way binding: synchronize input and property -->
+<input [(ngModel)]="name" placeholder="Enter your name" />
+<p>Your name is: {{ name }}</p>

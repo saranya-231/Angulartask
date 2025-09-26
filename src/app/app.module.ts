@@ -5,12 +5,15 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { DirectivesComponent } from './directives/directives.component';
 import { FormsModule } from '@angular/forms';
-import { SampletaskComponent } from './sampletask/sampletask.component';
+import { DatabindingComponent } from './databinding/databinding.component';
+
 @NgModule({
   declarations: [
+    // CommonModule,
     AppComponent,
     DirectivesComponent,
-    SampletaskComponent
+    DatabindingComponent,
+   
   ],
   imports: [
     BrowserModule,
